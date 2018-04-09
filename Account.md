@@ -11,13 +11,20 @@ An account is something that represents how much money you have got. An account 
     - The money you earn from your shop is temporarily stored in the shop account for that shop.
 - If you enable the [[Plot]] module:
     - If you collect [[plot tolls|Plot Toll]], the collected fee
-    - The plot itself is stored as a "non-monetary account" in the database so that it is counted when your account is analyzed with /balance
+    - The plot itself is stored as a "non-monetary account" in the database so that it is counted when your account is analyzed with /balance.
 
 # Obsolete accounts
 An account can be deleted from the database if it has not been directly accessed for a long time. Ways to directly access an account include:
 
 - It shows up on the list of accounts when a transaction is initiated
 - It is newly created
+
+The time to be obsolete is 60 days by default. This can be changed in the [`account.obsolete-time`][config-obsolete] config.
+
+# Selecting accounts
+When a player carries out a [[transaction]], he may have multiple available accounts to do the transaction with. XialotEcon will check all these accounts, then guess which one the player wants to use by assigning a score to each account that indicates the likelihood of the player wanting to use it. If the best account has way higher priority than other accounts, it will get chosen automatically, unless the player ran the `/choose-account` command before running this command.
+
+The threshold for choosing an account automatically can be set in the [`account.default-distinction`][config-distinct] config.
 
 # See also
 - [[Command, Balance]]
@@ -41,3 +48,6 @@ To facilitate analysis of an account owner's financial state, accounts are also 
 
 ### Touch
 The last time this account has been directly accessed, used for deleting [obsolete accounts](#obsolete-accounts).
+
+[config-obsolete]: https://github.com/dihydrogen-monoxide/XialotEcon/blob/57b61404f3e9e01f66f415f8df935c27e02d6b49/resources/config.yml#L77
+[config-obsolete]: https://github.com/dihydrogen-monoxide/XialotEcon/blob/57b61404f3e9e01f66f415f8df935c27e02d6b49/resources/config.yml#L80
