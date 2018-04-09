@@ -1,0 +1,1 @@
+A dotname is an identifier for an implementation. For example, different types of accounts are distinguished by the [[account type|Account#account-type]], and the type for the **bank** accounts created by **PlayerModule** of **XialotEcon** is `xialotecon.player.bank`, etc.

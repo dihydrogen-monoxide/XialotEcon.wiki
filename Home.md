@@ -1,1 +1,1 @@
-Welcome to the XialotEcon wiki!
+XialotEcon is a very flexible economy plugin. You can use it to do only basic things like paying money and receiving money by commands, but you can also use it to do powerful things, from banks, loans, shops to putting money into wallet items and throwing them around.
