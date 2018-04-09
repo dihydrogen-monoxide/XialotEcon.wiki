@@ -50,4 +50,4 @@ To facilitate analysis of an account owner's financial state, accounts are also 
 The last time this account has been directly accessed, used for deleting [obsolete accounts](#obsolete-accounts).
 
 [config-obsolete]: https://github.com/dihydrogen-monoxide/XialotEcon/blob/57b61404f3e9e01f66f415f8df935c27e02d6b49/resources/config.yml#L77
-[config-obsolete]: https://github.com/dihydrogen-monoxide/XialotEcon/blob/57b61404f3e9e01f66f415f8df935c27e02d6b49/resources/config.yml#L80
+[config-distinct]: https://github.com/dihydrogen-monoxide/XialotEcon/blob/57b61404f3e9e01f66f415f8df935c27e02d6b49/resources/config.yml#L80
