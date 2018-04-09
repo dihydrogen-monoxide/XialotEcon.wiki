@@ -20,7 +20,7 @@ An account can be deleted from the database if it has not been directly accessed
 - It is newly created
 
 # See also
-- [[Commands/Balance]]
+- [[Command, Balance]]
 
 # Nerdy stuff
 ## Technical definition
